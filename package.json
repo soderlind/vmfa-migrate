@@ -1,6 +1,6 @@
 {
 	"name": "vmfa-migrate",
-	"version": "0.3.5",
+	"version": "0.3.6",
 	"description": "Migration add-on for Virtual Media Folders.",
 	"author": "Per Soderlind",
 	"license": "GPL-2.0-or-later",
@@ -31,9 +31,13 @@
 		"@vitejs/plugin-react": "^6.0.3",
 		"@wordpress/scripts": "^32.6.0",
 		"jsdom": "^29.1.1",
+		"vite": "^8.4.1",
 		"vitest": "^4.1.11"
 	},
 	"overrides": {
-		"eslint": "^10.0.0"
+		"eslint": "^10.0.0",
+		"@wordpress/theme": {
+			"vite": "$vite"
+		}
 	}
 }

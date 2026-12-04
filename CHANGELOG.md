@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.3.6] - 2026-12-04
+
+### Fixed
+
+- Release build: `package-lock.json` is in sync again, so the release zip is built (0.3.5 shipped without one).
+
 ## [0.3.5] - 2026-12-04
 
 ### Changed
