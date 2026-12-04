@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.3.5] - 2026-12-04
+
+### Changed
+
+- Minimum WordPress version is now 7.0.
+- Updated dependencies, including Action Scheduler 3.9 → 4.2, `@wordpress/element` 6 → 8, `@wordpress/icons` 11 → 15, `jsdom` 28 → 29 and `@vitejs/plugin-react` 5 → 6.
+- Bumped GitHub Actions (`actions/checkout` and `actions/setup-node` v4 → v7, `softprops/action-gh-release`).
+
 ## [0.3.4] - 2026-12-04
 
 ### Changed
