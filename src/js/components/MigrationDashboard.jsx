@@ -172,7 +172,9 @@ export default function MigrationDashboard() {
 								<PreviewPanel
 									preview={preview}
 									includeTaxonomies={includeTaxonomies}
-									onIncludeTaxonomiesChange={setIncludeTaxonomies}
+									onIncludeTaxonomiesChange={
+										setIncludeTaxonomies
+									}
 								/>
 							)}
 						</CardBody>

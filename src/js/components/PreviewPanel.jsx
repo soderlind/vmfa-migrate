@@ -74,11 +74,17 @@ export default function PreviewPanel({
 			)}
 
 			{taxonomies.length > 0 && (
-				<div className="vmfa-migrate-preview__taxonomies" style={{ marginTop: '16px' }}>
+				<div
+					className="vmfa-migrate-preview__taxonomies"
+					style={{ marginTop: '16px' }}
+				>
 					<h4 style={{ marginBottom: '8px' }}>
 						{__('Additional Taxonomies', 'vmfa-migrate')}
 					</h4>
-					<table className="widefat striped" style={{ marginTop: '8px' }}>
+					<table
+						className="widefat striped"
+						style={{ marginTop: '8px' }}
+					>
 						<thead>
 							<tr>
 								<th>{__('Taxonomy', 'vmfa-migrate')}</th>

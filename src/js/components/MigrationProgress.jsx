@@ -89,9 +89,7 @@ export default function MigrationProgress({ jobId }) {
 			<table className="widefat" style={{ maxWidth: '500px' }}>
 				<tbody>
 					<tr>
-						<th colSpan="2">
-							{__('Folders', 'vmfa-migrate')}
-						</th>
+						<th colSpan="2">{__('Folders', 'vmfa-migrate')}</th>
 					</tr>
 					<tr>
 						<td>{__('Created', 'vmfa-migrate')}</td>
@@ -114,13 +112,14 @@ export default function MigrationProgress({ jobId }) {
 							([slug, result]) => (
 								<Fragment key={slug}>
 									<tr>
-										<th colSpan="2">
-											{result.label}
-										</th>
+										<th colSpan="2">{result.label}</th>
 									</tr>
 									<tr>
 										<td>
-											{__('Terms created', 'vmfa-migrate')}
+											{__(
+												'Terms created',
+												'vmfa-migrate'
+											)}
 										</td>
 										<td>{result.terms_created}</td>
 									</tr>
@@ -132,17 +131,12 @@ export default function MigrationProgress({ jobId }) {
 									</tr>
 									<tr>
 										<td>
-											{__(
-												'Assignments',
-												'vmfa-migrate'
-											)}
+											{__('Assignments', 'vmfa-migrate')}
 										</td>
 										<td>{result.assignments}</td>
 									</tr>
 									<tr>
-										<td>
-											{__('Errors', 'vmfa-migrate')}
-										</td>
+										<td>{__('Errors', 'vmfa-migrate')}</td>
 										<td>{result.errors}</td>
 									</tr>
 								</Fragment>
