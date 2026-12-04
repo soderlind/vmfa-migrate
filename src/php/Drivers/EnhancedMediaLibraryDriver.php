@@ -97,6 +97,8 @@ final class EnhancedMediaLibraryDriver extends AbstractTaxonomyDriver implements
 	 * Get terms for an additional taxonomy.
 	 *
 	 * @inheritDoc
+	 *
+	 * @param string $taxonomy Taxonomy slug.
 	 */
 	public function get_taxonomy_terms( string $taxonomy ): array {
 		return $this->get_terms_for_taxonomy( $taxonomy );
@@ -106,6 +108,8 @@ final class EnhancedMediaLibraryDriver extends AbstractTaxonomyDriver implements
 	 * Get attachment-to-term assignments for an additional taxonomy.
 	 *
 	 * @inheritDoc
+	 *
+	 * @param string $taxonomy Taxonomy slug.
 	 */
 	public function get_taxonomy_assignments( string $taxonomy ): \Generator {
 		yield from $this->iterate_taxonomy_assignments( $taxonomy );

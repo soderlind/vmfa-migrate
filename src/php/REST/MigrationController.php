@@ -99,17 +99,17 @@ final class MigrationController extends WP_REST_Controller {
 				'callback'            => [ $this, 'start_migration' ],
 				'permission_callback' => [ $this, 'check_permission' ],
 				'args'                => [
-					'slug'              => [
+					'slug'               => [
 						'required'          => true,
 						'type'              => 'string',
 						'sanitize_callback' => 'sanitize_key',
 					],
-					'batch_size'        => [
+					'batch_size'         => [
 						'type'              => 'integer',
 						'default'           => 100,
 						'sanitize_callback' => 'absint',
 					],
-					'conflict_strategy' => [
+					'conflict_strategy'  => [
 						'type'              => 'string',
 						'default'           => 'skip',
 						'enum'              => [ 'skip', 'merge', 'overwrite' ],
