@@ -101,9 +101,9 @@ final class MigrationService {
 			);
 		}
 
-		$batch_size           = isset( $options['batch_size'] ) ? absint( $options['batch_size'] ) : 100;
-		$conflict             = isset( $options['conflict_strategy'] ) ? sanitize_key( $options['conflict_strategy'] ) : 'skip';
-		$include_taxonomies   = ! empty( $options['include_taxonomies'] );
+		$batch_size         = isset( $options['batch_size'] ) ? absint( $options['batch_size'] ) : 100;
+		$conflict           = isset( $options['conflict_strategy'] ) ? sanitize_key( $options['conflict_strategy'] ) : 'skip';
+		$include_taxonomies = ! empty( $options['include_taxonomies'] );
 
 		if ( $batch_size < 1 ) {
 			$batch_size = 100;
@@ -128,20 +128,20 @@ final class MigrationService {
 		$stats  = $driver->get_stats();
 
 		$job_data = [
-			'driver_slug'       => $driver_slug,
-			'folder_map'        => $folder_map,
-			'batch_size'        => $batch_size,
-			'conflict'          => $conflict,
-			'total'             => $stats['assignment_count'],
-			'processed'         => 0,
-			'skipped'           => 0,
-			'assigned'          => 0,
-			'errors'            => 0,
-			'status'            => 'running',
-			'folders_created'   => $folders_created,
-			'taxonomy_results'  => $taxonomy_results,
-			'started_at'        => time(),
-			'completed_at'      => null,
+			'driver_slug'      => $driver_slug,
+			'folder_map'       => $folder_map,
+			'batch_size'       => $batch_size,
+			'conflict'         => $conflict,
+			'total'            => $stats['assignment_count'],
+			'processed'        => 0,
+			'skipped'          => 0,
+			'assigned'         => 0,
+			'errors'           => 0,
+			'status'           => 'running',
+			'folders_created'  => $folders_created,
+			'taxonomy_results' => $taxonomy_results,
+			'started_at'       => time(),
+			'completed_at'     => null,
 		];
 
 		update_option( self::JOB_PREFIX . $job_id, $job_data, false );
@@ -517,8 +517,8 @@ final class MigrationService {
 	 * Create taxonomy terms mirroring a source term tree.
 	 *
 	 * @param array<int, array{id: int, name: string, slug: string, parent_id: int}> $source_terms Source terms.
-	 * @param string                                                                  $taxonomy     Target taxonomy slug.
-	 * @param string                                                                  $conflict     Conflict strategy.
+	 * @param string                                                                 $taxonomy     Target taxonomy slug.
+	 * @param string                                                                 $conflict     Conflict strategy.
 	 * @return array<int, array{wp_term_id: int, created: bool}>
 	 */
 	private function create_taxonomy_terms( array $source_terms, string $taxonomy, string $conflict ): array {

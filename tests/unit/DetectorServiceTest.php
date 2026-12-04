@@ -32,7 +32,7 @@ it( 'returns empty array when no sources are available', function () {
 	$wpdb->term_relationships = 'wp_term_relationships';
 
 	$wpdb->shouldReceive( 'prepare' )->andReturn( '' );
-	$wpdb->shouldReceive( 'get_var' )->andReturn( '0' );
+	$wpdb->shouldReceive( 'get_var' )->andReturnNull();
 
 	$detector = new VmfaMigrate\Services\DetectorService();
 	$sources  = $detector->get_available_sources();
