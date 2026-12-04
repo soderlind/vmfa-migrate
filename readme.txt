@@ -4,7 +4,7 @@ Tags: media, folders, migration, import
 Requires at least: 6.8
 Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 0.3.3
+Stable tag: 0.3.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -82,6 +82,9 @@ Replace `media_tag` with the actual taxonomy slug shown during migration
 4. Go to Media → Folder Settings → Migration.
 
 == Changelog ==
+
+= 0.3.4 =
+* Changed: Tested up to WordPress 7.2.
 
 = 0.3.3 =
 * Fixed: Prevent a fatal error when the "Virtual Media Folders" parent plugin is missing or older than 2.0.0; show an admin notice instead.
