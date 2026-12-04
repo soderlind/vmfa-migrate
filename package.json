@@ -1,6 +1,6 @@
 {
 	"name": "vmfa-migrate",
-	"version": "0.3.3",
+	"version": "0.3.4",
 	"description": "Migration add-on for Virtual Media Folders.",
 	"author": "Per Soderlind",
 	"license": "GPL-2.0-or-later",
@@ -8,7 +8,6 @@
 		"build": "wp-scripts build src/js/index.js src/wp7-compat.js --output-path=build",
 		"start": "wp-scripts start src/js/index.js src/wp7-compat.js --output-path=build",
 		"lint:js": "wp-scripts lint-js src/js",
-		"lint:css": "wp-scripts lint-style src/css",
 		"test": "vitest run",
 		"test:watch": "vitest",
 		"i18n": "npm run i18n:make-pot && npm run i18n:update-po && npm run i18n:make-mo && npm run i18n:make-json && npm run i18n:make-php",
