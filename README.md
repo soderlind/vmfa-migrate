@@ -18,7 +18,7 @@ Migration add-on for [Virtual Media Folders](https://github.com/soderlind/virtua
 
 ## Requirements
 
-- WordPress 6.8+
+- WordPress 7.0+
 - PHP 8.3+
 - [Virtual Media Folders](https://github.com/soderlind/virtual-media-folders) 2.0.0+
 

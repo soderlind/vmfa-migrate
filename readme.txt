@@ -1,10 +1,10 @@
 === Virtual Media Folders - Migrate ===
 Contributors: suspended
 Tags: media, folders, migration, import
-Requires at least: 6.8
+Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 0.3.4
+Stable tag: 0.3.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -82,6 +82,11 @@ Replace `media_tag` with the actual taxonomy slug shown during migration
 4. Go to Media → Folder Settings → Migration.
 
 == Changelog ==
+
+= 0.3.5 =
+* Changed: Minimum WordPress version is now 7.0.
+* Changed: Updated dependencies, including Action Scheduler 3.9 → 4.2, `@wordpress/element` 6 → 8, `@wordpress/icons` 11 → 15, `jsdom` 28 → 29 and `@vitejs/plugin-react` 5 → 6.
+* Changed: Bumped GitHub Actions.
 
 = 0.3.4 =
 * Changed: Tested up to WordPress 7.2.
